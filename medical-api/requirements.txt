@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+transformers
+accelerate
+bitsandbytes
+peft
+torch
+pillow
+pytesseract
